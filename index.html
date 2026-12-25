@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="EASY LIFE - Technology for Everyone">
+    <title>EASY LIFE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-icon">E</div>
+        <div>
+            <h2>EASY LIFE</h2>
+            <p id="tag">التكنولوجيا للجميع</p>
+        </div>
+    </div>
+
+    <div class="header-controls">
+        <button id="languageBtn" class="small-btn">English</button>
+        <button id="contrastBtn" class="small-btn" aria-label="High contrast">◐</button>
+    </div>
+</header>
+
+<div class="accessibility-bar">
+    <button id="decreaseFont" aria-label="تصغير الخط">A−</button>
+    <button id="resetFont" aria-label="إعادة حجم الخط">A</button>
+    <button id="increaseFont" aria-label="تكبير الخط">A+</button>
+</div>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-label">TECHNOLOGY FOR EVERYONE</span>
+            <h1 id="welcome">مرحباً بك في EASY LIFE</h1>
+            <p id="subtitle">
+                أدوات ذكية تساعدك على التواصل والاستقلالية في حياتك اليومية.
+            </p>
+            <button id="heroStart" class="primary-btn">
+                ابدأ الآن
+            </button>
+        </div>
+        <div class="hero-symbol">♿</div>
+    </section>
+
+    <section class="services-section" id="servicesSection">
+        <div class="section-heading">
+            <span class="section-label">EASY LIFE</span>
+            <h2 id="servicesTitle">خدماتنا</h2>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <div class="service-icon vision-icon">◉</div>
+                <h3 id="visionTitle">مساعدة البصر</h3>
+                <p id="visionDesc">
+                    استمع إلى النصوص المكتوبة.
+                </p>
+                <button class="service-btn" data-tool="vision" id="visionBtn">
+                    ابدأ الآن
+                </button>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon hearing-icon">♫</div>
+                <h3 id="hearingTitle">مساعدة السمع</h3>
+                <p id="hearingDesc">
+                    حوّل الكلام المنطوق إلى نص.
+                </p>
+                <button class="service-btn" data-tool="hearing" id="hearingBtn">
+                    ابدأ الآن
+                </button>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon mobility-icon">⌘</div>
+                <h3 id="mobilityTitle">مساعدة الحركة</h3>
+                <p id="mobilityDesc">
+                    تحكم في التطبيق باستخدام صوتك.
+                </p>
+                <button class="service-btn" data-tool="mobility" id="mobilityBtn">
+                    ابدأ الآن
+                </button>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon communication-icon">☏</div>
+                <h3 id="communicationTitle">التواصل</h3>
+                <p id="communicationDesc">
+                    عبارات جاهزة لتسهيل التواصل.
+                </p>
+                <button class="service-btn" data-tool="communication" id="communicationBtn">
+                    ابدأ الآن
+                </button>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="toolPanel" class="tool-panel" hidden>
+        <div class="tool-header">
+            <h2 id="toolTitle"></h2>
+            <button id="closeTool" class="close-btn" aria-label="Close">✕</button>
+        </div>
+        <div id="toolContent"></div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>EASY LIFE</h3>
+    <p id="footerText">Technology for Everyone</p>
+</footer>
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js");
+    });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+
+{
+  "name": "EASY LIFE",
+  "short_name": "EASY LIFE",
+  "description": "Technology for Everyone",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "orientation": "portrait"
+}
